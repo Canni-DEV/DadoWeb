@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dice 3D</title>
+  <style>
+    html,body,#app{height:100%;margin:0;background:#e6e6e6}
+    .ui{position:fixed;top:16px;left:16px;background:#ffffffcc;
+        backdrop-filter: blur(6px); padding:12px 14px;border-radius:14px;font-family:system-ui; user-select:none}
+    .ui label{display:block;font-size:12px;margin-bottom:6px}
+    .ui select,.ui button{font-size:14px}
+    .ui .row{display:flex; gap:8px; align-items:center}
+    canvas{display:block}
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div class="ui">
+    <div class="row">
+      <label>Caras:
+        <select id="faces">
+          <option value="6">6</option>
+          <option value="8">8</option>
+          <option value="12">12</option>
+          <option value="20">20</option>
+        </select>
+      </label>
+      <button id="roll">Lanzar</button>
+    </div>
+  </div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
